@@ -1,0 +1,278 @@
+/* =========================
+   GENERAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#071633;
+    color:white;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    position:fixed;
+    width:100%;
+    top:0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background:rgba(0,0,0,0.6);
+    z-index:1000;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    color:gold;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+    font-weight:bold;
+}
+
+.nav-links a:hover{
+    color:gold;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero{
+    height:100vh;
+
+    background-image:url("images/hero-bg.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+/* =========================
+   PROFILE SECTION
+========================= */
+
+.profile-section{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:100px 50px;
+    min-height:100vh;
+    background:#24365d;
+    gap:50px;
+}
+
+.profile-left{
+    text-align:center;
+}
+
+.profile-left h3{
+    font-size:35px;
+    margin-bottom:10px;
+}
+
+.profile-left h1{
+    font-size:45px;
+}
+
+.profile-left img{
+    width:320px;
+    margin-top:30px;
+    border-radius:50%;
+    border:5px solid gold;
+}
+
+.profile-right{
+    width:45%;
+}
+
+.profile-right h2{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.profile-right p{
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+/* =========================
+   SKILLS
+========================= */
+
+.skills{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+
+.skills img{
+    width:70px;
+    height:70px;
+    object-fit:contain;
+    background:white;
+    padding:8px;
+    border-radius:10px;
+}
+
+/* =========================
+   PROJECT SECTION
+========================= */
+
+.projects-section{
+    min-height:100vh;
+    padding:100px 50px;
+    text-align:center;
+
+    background-image:url("./images/hero-bg.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.projects-section h1{
+    font-size:60px;
+    margin:40px 0;
+}
+
+.project-gallery{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.project-gallery img{
+    width:250px;
+    height:350px;
+    object-fit:cover;
+    border:4px solid white;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.project-gallery img:hover{
+    transform:scale(1.05);
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-section{
+    min-height:60vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:50px;
+}
+
+.contact-section h1{
+    font-size:55px;
+    max-width:900px;
+}
+
+.contact-section p{
+    margin-top:30px;
+    font-size:25px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:black;
+}
+
+/* =========================
+   TABS
+========================= */
+
+.tabs{
+    margin-bottom:30px;
+}
+
+.tabs a{
+    text-decoration:none;
+    color:white;
+    margin-right:20px;
+    font-weight:bold;
+}
+
+.tabs a:hover{
+    color:gold;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .nav-links{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .profile-section{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .profile-right{
+        width:100%;
+    }
+
+    .overlay h1{
+        font-size:50px;
+    }
+
+    .overlay h2{
+        font-size:35px;
+    }
+
+    .projects-section h1,
+    .contact-section h1{
+        font-size:35px;
+    }
+
+    .project-gallery img{
+        width:90%;
+        height:auto;
+    }
+}
